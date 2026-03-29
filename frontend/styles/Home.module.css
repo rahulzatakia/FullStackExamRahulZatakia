@@ -1,0 +1,132 @@
+.container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  margin: 0 -20px 20px -20px;
+}
+
+.heroContent h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.heroContent p {
+  font-size: 24px;
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.ctaButton {
+  display: inline-block;
+  background-color: white;
+  color: #667eea;
+  padding: 12px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.ctaButton:hover {
+  background-color: #f0f0f0;
+  text-decoration: none;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.featureCard {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.featureIcon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.featureCard h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.featureCard p {
+  color: #666;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.cta {
+  background-color: #f8f9fa;
+  padding: 60px 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin: 40px 0;
+}
+
+.cta h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.cta p {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.primaryButton {
+  display: inline-block;
+  background-color: #007bff;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+.primaryButton:hover {
+  background-color: #0056b3;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .heroContent h1 {
+    font-size: 32px;
+  }
+
+  .heroContent p {
+    font-size: 18px;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .cta h2 {
+    font-size: 24px;
+  }
+
+  .cta p {
+    font-size: 16px;
+  }
+}

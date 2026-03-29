@@ -1,0 +1,2 @@
+# Views folder
+# This backend returns JSON responses. Templates/views are handled by the Next.js frontend.
